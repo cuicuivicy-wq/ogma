@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OGMA | 首期线下工作坊意向登记</title>
+    <meta
+      name="description"
+      content="填写 OGMA 中国首期线下创新实践工作坊意向登记，提交身份背景、实践方向与核心学习问题。"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header is-scrolled" data-header>
+      <a class="brand" href="index.html#top" aria-label="OGMA 首页" data-i18n-aria-label="brand.aria">
+        <span class="brand-mark">OGMA</span>
+        <span class="brand-text">
+          <strong>Open Global Music Academy</strong>
+          <span data-i18n="brand.platform">China Platform</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航" data-i18n-aria-label="nav.aria">
+        <a href="index.html#about" data-i18n="nav.about">组织背景</a>
+        <a href="index.html#platform" data-i18n="nav.platform">平台价值</a>
+        <a href="index.html#programs" data-i18n="nav.programs">产品体系</a>
+        <a href="index.html#timeline" data-i18n="nav.timeline">2026路径</a>
+        <a href="index.html#contact" data-i18n="nav.contact">加入OGMA</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="language-switch" aria-label="语言切换" data-i18n-aria-label="lang.aria">
+          <button class="language-option is-active" type="button" data-lang-option="zh" aria-pressed="true">
+            中文
+          </button>
+          <span aria-hidden="true">/</span>
+          <button class="language-option" type="button" data-lang-option="en" aria-pressed="false">
+            EN
+          </button>
+        </div>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="打开导航"
+          data-i18n-aria-label="nav.toggle"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="interest-page" id="top">
+      <section class="interest-hero section-anchor">
+        <div>
+          <p class="eyebrow" data-i18n="interest.eyebrow">Workshop interest form</p>
+          <h1 data-i18n="interest.title">首期线下工作坊意向登记</h1>
+          <p data-i18n="interest.copy">
+            请填写你的基本信息、身份背景、实践方向与核心问题。项目组将根据首期活动安排与筛选机制，后续同步报名通知。
+          </p>
+        </div>
+        <a class="button button-tertiary" href="index.html#contact" data-i18n="interest.back">返回首页</a>
+      </section>
+
+      <section class="section interest-section">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="interest.sectionEyebrow">Application profile</p>
+          <h2 data-i18n="interest.sectionTitle">填写工作坊意向</h2>
+        </div>
+
+        <form class="interest-form" data-interest-form>
+          <div class="form-grid">
+            <label>
+              <span data-i18n="interest.name">姓名</span>
+              <input
+                name="name"
+                type="text"
+                required
+                autocomplete="name"
+                placeholder="请输入姓名"
+                data-i18n-placeholder="interest.namePlaceholder"
+              />
+            </label>
+            <label>
+              <span data-i18n="interest.identity">身份类型</span>
+              <select name="identity" required>
+                <option value="" data-i18n="interest.identityPlaceholder">请选择身份</option>
+                <option value="teacher" data-i18n="interest.identityTeacher">中小学音乐教师</option>
+                <option value="young-teacher" data-i18n="interest.identityYoung">青年音乐教师</option>
+                <option value="student" data-i18n="interest.identityStudent">音乐教育专业学生</option>
+                <option value="researcher" data-i18n="interest.identityResearcher">教研员 / 骨干教师</option>
+                <option value="university" data-i18n="interest.identityUniversity">高校教师 / 研究者</option>
+                <option value="other" data-i18n="interest.identityOther">相关实践者</option>
+              </select>
+            </label>
+            <label>
+              <span data-i18n="interest.organization">所在单位 / 学校</span>
+              <input
+                name="organization"
+                type="text"
+                autocomplete="organization"
+                placeholder="请输入单位或学校名称"
+                data-i18n-placeholder="interest.organizationPlaceholder"
+              />
+            </label>
+            <label>
+              <span data-i18n="interest.contact">联系方式</span>
+              <input
+                name="contact"
+                type="text"
+                required
+                autocomplete="email"
+                placeholder="手机号或邮箱"
+                data-i18n-placeholder="interest.contactPlaceholder"
+              />
+            </label>
+            <label>
+              <span data-i18n="interest.city">所在城市</span>
+              <input
+                name="city"
+                type="text"
+                placeholder="城市 / 地区"
+                data-i18n-placeholder="interest.cityPlaceholder"
+              />
+            </label>
+            <label>
+              <span data-i18n="interest.direction">意向实践方向</span>
+              <select name="direction" required>
+                <option value="" data-i18n="interest.directionPlaceholder">请选择方向</option>
+                <option value="mother-music" data-i18n="interest.directionMother">母亲音乐</option>
+                <option value="music-healing" data-i18n="interest.directionHealing">音乐疗愈</option>
+                <option value="educational-drama" data-i18n="interest.directionDrama">教育戏剧</option>
+                <option value="undecided" data-i18n="interest.directionUndecided">暂不确定，希望了解后选择</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            <span data-i18n="interest.concern">目前最关注的音乐教育问题</span>
+            <textarea
+              name="concern"
+              required
+              rows="4"
+              placeholder="例如：AI备课、新课标课例、公开课打磨、综合艺术课堂等"
+              data-i18n-placeholder="interest.concernPlaceholder"
+            ></textarea>
+          </label>
+
+          <label>
+            <span data-i18n="interest.reason">为什么希望参加本次工作坊</span>
+            <textarea
+              name="reason"
+              rows="4"
+              placeholder="简要说明你的学习目标、实践场景或期待获得的支持"
+              data-i18n-placeholder="interest.reasonPlaceholder"
+            ></textarea>
+          </label>
+
+          <fieldset>
+            <legend data-i18n="interest.cocreate">是否愿意参与小组共创和成果展示？</legend>
+            <label class="choice-line">
+              <input type="radio" name="cocreate" value="yes" required />
+              <span data-i18n="interest.yes">是</span>
+            </label>
+            <label class="choice-line">
+              <input type="radio" name="cocreate" value="no" />
+              <span data-i18n="interest.no">否</span>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend data-i18n="interest.casework">是否愿意提交已有课堂案例、活动经验或实践问题？</legend>
+            <label class="choice-line">
+              <input type="radio" name="casework" value="yes" required />
+              <span data-i18n="interest.yes">是</span>
+            </label>
+            <label class="choice-line">
+              <input type="radio" name="casework" value="no" />
+              <span data-i18n="interest.no">否</span>
+            </label>
+          </fieldset>
+
+          <label class="consent-line">
+            <input type="checkbox" name="consent" value="agreed" required />
+            <span data-i18n="interest.consent">
+              我同意项目组在后续沟通中使用本表信息；如涉及活动影像或学习成果公开展示，将另行确认授权范围。
+            </span>
+          </label>
+
+          <div class="form-actions">
+            <button class="button button-primary" type="submit" data-i18n="interest.submit">提交意向</button>
+            <button class="button button-tertiary" type="reset" data-i18n="interest.reset">清空</button>
+          </div>
+
+          <div class="form-success" data-interest-success hidden>
+            <strong data-i18n="interest.successTitle">意向已记录</strong>
+            <p data-i18n="interest.successCopy">已在当前浏览器保存你的报名意向。项目组接入正式报名系统后，可按此结构同步字段。</p>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
